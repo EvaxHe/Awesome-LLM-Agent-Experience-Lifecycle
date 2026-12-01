@@ -1,5 +1,5 @@
 {
- "generated": "2026-08-10",
+ "generated": "2026-12-01",
  "stage_names": {
   "1": "Acquisition",
   "2": "Representation",
@@ -303,7 +303,7 @@
    "updated": "Skills + verifier",
    "experience": "Documents + self-built tasks",
    "contribution": "Bootstraps transferable skills and verification without target-task supervision",
-   "code": ""
+   "code": "https://github.com/OpenLAIR/OpenSkill"
   },
   {
    "bibkey": "privacy_multi_agent_2026",
