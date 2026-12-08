@@ -90,6 +90,7 @@ BENCH_LINKS = {
     "saxena2025continuous": "https://arxiv.org/abs/2511.10049",         # Continuous Benchmark Generation
     "wei2025evo": "https://arxiv.org/abs/2511.20857",                   # Self-Evolving Memory (Evo-Memory)
     "belle2025agents": "https://arxiv.org/abs/2506.04651",             # Strategic Catan (Agents of Change)
+    "lenton2026continual": "https://arxiv.org/abs/2611.14505",          # Continual-ARC
 }
 
 
