@@ -14,7 +14,7 @@ from raw interaction to persistent memory, abstracted skills, internalized weigh
 [![License](https://img.shields.io/github/license/EvaxHe/Awesome-LLM-Agent-Experience-Lifecycle)](LICENSE)
 
 <!-- BEGIN:STATS -->
-**90 systems** across the 8 stages (7 cross-cutting) · **14 benchmarks** · **9 governance/threat papers** · **14 related surveys** · last verified **2026-12-07**
+**90 systems** across the 8 stages (7 cross-cutting) · **15 benchmarks** · **9 governance/threat papers** · **14 related surveys** · last verified **2026-12-08**
 
 <sub>Per-stage counts (systems may appear under more than one stage): S1 27 · S2 20 · S3 19 · S4 25 · S5 31 · S6 44 · S7 4 · S8 19</sub>
 <!-- END:STATS -->
@@ -429,6 +429,7 @@ A `rollback-and-rerun` delta is the recommended default BEC probe.
 <!-- BEGIN:BENCHMARKS -->
 | Year | Benchmark | Domain | Change axis | Key signal | BEC discipline |
 | :---: | --- | --- | --- | --- | --- |
+| 2026 | [Continual-ARC](https://arxiv.org/abs/2611.14505) | Abstract reasoning (ARC-AGI) | Recurring tasks after dormant gaps | Feedback saved on returning and unseen tasks | Strong (fresh instance on every return; frozen tests; scored against a reset) |
 | 2026 | [GeoEvolver](https://arxiv.org/abs/2602.02559) | Earth observation (multi-agent) | Domain shift | Domain-specific MA experience | Some (natural domain drift) |
 | 2026 | [LOCA-Bench](https://arxiv.org/abs/2602.07962) | Language agents | Controllable context growth | Context-management strategies | Limited |
 | 2025 | [Continual Coding](https://arxiv.org/abs/2507.00014) | Coding agents | Issue stream | Continual code-fix | Some (issues evolve naturally) |
@@ -448,6 +449,7 @@ A `rollback-and-rerun` delta is the recommended default BEC probe.
 
 | Benchmark | Fwd xfer | Bwd xfer | Plast/Stab | Mem cost | Skill reuse | Shortcut | Adv-rob |
 | --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| Continual-ARC | ● | ◐ | ○ | ◐ | ● | ○ | ○ |
 | GeoEvolver | ◐ | ○ | ○ | ○ | ○ | ○ | ○ |
 | LOCA-Bench | ○ | ○ | ○ | ● | ○ | ○ | ○ |
 | Continual Coding | ● | ● | ● | ○ | ○ | ○ | ○ |
@@ -580,5 +582,5 @@ date refresh automatically each week.
 ---
 
 <div align="center">
-<sub>Last verified 2026-12-07 · built from <code>data/literature_matrix.csv</code> by <code>scripts/build_readme.py</code></sub>
+<sub>Last verified 2026-12-08 · built from <code>data/literature_matrix.csv</code> by <code>scripts/build_readme.py</code></sub>
 </div>
