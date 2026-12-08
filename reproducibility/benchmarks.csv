@@ -13,3 +13,4 @@ Continual Coding,2025,Coding agents,Streaming issues,Issue stream,Continual code
 Self-Evolving Memory Benchmark,2025,Test-time learning + memory,Streaming,Test-time learning,Self-evolving memory,Limited,wei2025evo,partial,none,none,partial,none,none,none
 GeoEvolver,2026,Earth observation (multi-agent),Domain stream,Domain shift,Domain-specific MA experience,Some (natural domain drift),dai2026experience,partial,none,none,none,none,none,none
 SHADE-Arena (adversarial),2025,Multi-agent,Per-task,Adversarial,Saboteur vs. monitor,Strong (adversarial structure resists memorization),kutasov2025shade,none,none,none,none,none,none,full
+Continual-ARC,2026,Abstract reasoning (ARC-AGI),Long,Recurring tasks after dormant gaps,Feedback saved on returning tasks,Strong (fresh instance on every return; scored against a reset),lenton2026continual,partial,partial,none,none,full,none,none
