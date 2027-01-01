@@ -14,9 +14,9 @@ from raw interaction to persistent memory, abstracted skills, internalized weigh
 [![License](https://img.shields.io/github/license/EvaxHe/Awesome-LLM-Agent-Experience-Lifecycle)](LICENSE)
 
 <!-- BEGIN:STATS -->
-**90 systems** across the 8 stages (7 cross-cutting) · **14 benchmarks** · **9 governance/threat papers** · **14 related surveys** · last verified **2026-12-28**
+**91 systems** across the 8 stages (7 cross-cutting) · **14 benchmarks** · **9 governance/threat papers** · **14 related surveys** · last verified **2027-01-01**
 
-<sub>Per-stage counts (systems may appear under more than one stage): S1 27 · S2 20 · S3 19 · S4 25 · S5 31 · S6 44 · S7 4 · S8 19</sub>
+<sub>Per-stage counts (systems may appear under more than one stage): S1 27 · S2 20 · S3 19 · S4 25 · S5 32 · S6 44 · S7 4 · S8 20</sub>
 <!-- END:STATS -->
 
 </div>
@@ -196,7 +196,7 @@ cross-cutting **Governance / threat** layer that the others omit.
 | 2023 | [Reflexion: Language Agents with Verbal Reinforcement Learning](https://arxiv.org/abs/2303.11366) | NeurIPS 2023 | External episodic notes | Verbal RL substitute for parameter updates |  |
 | 2023 | [Voyager: An Open-Ended Embodied Agent with Large Language Models](https://arxiv.org/abs/2305.16291) | NeurIPS 2023 / arXiv 2305.16291 | External skill library | First lifelong agent with reusable skill library | [code](https://voyager.minedojo.org/) |
 
-### <a id="s5"></a>S5 — Abstraction  ·  `31 systems`
+### <a id="s5"></a>S5 — Abstraction  ·  `32 systems`
 
 > How experience becomes reusable capability — skills, heuristics, procedural templates, workflows, tools.
 
@@ -210,6 +210,7 @@ cross-cutting **Governance / threat** layer that the others omit.
 | 2026 | [The Single-Multi Evolution Loop](https://arxiv.org/abs/2602.05182) | arXiv | Weights | Single-multi loop |  |
 | 2026 | [Trajectory-Informed Memory Generation for Self-Improving Agent Systems](https://arxiv.org/html/2603.10600) | arXiv 2603.10600 | External tip memory | Sub-task vs task-level memory comparison |  |
 | 2026 | [Unified Evolution of Skill-Augmented Agents via RL](https://arxiv.org/html/2605.06130v3) | arXiv 2605.06130 | Skills + weights | Skill+RL unified |  |
+| 2026 | [Who Remembers What? Multi-Granularity Memory Extraction for Multi-User, Multi-Agent Interaction (MixUA)](https://arxiv.org/abs/2611.10439) | arXiv 2611.10439 | Memory | Assigns each lesson to a user-agent pair, user, agent, or global scope |  |
 | 2025 | [A Self-Optimizing Agent with Dynamic Hierarchical Workflow](https://arxiv.org/html/2508.02959) | arXiv 2508.02959 | Workflow | Workflow self-optimization |  |
 | 2025 | [A-MEM: Zettelkasten-Inspired Self-Organizing Memory for LLM Agents](https://arxiv.org/abs/2502.12110) | arXiv | External memory | Self-organizing memory |  |
 | 2025 | [AdaptFlow: Adaptive Workflow Optimization via Meta-Learning](https://arxiv.org/html/2508.08053) | arXiv 2508.08053 | Workflow | Generalizable workflow init |  |
@@ -293,7 +294,7 @@ cross-cutting **Governance / threat** layer that the others omit.
 | 2025 | [MemOS: An Operating System for Memory](https://arxiv.org/abs/2507.03724) | arXiv | External memory | Memory OS abstraction |  |
 | 2025 | [Self-Evolving LLM Agents for Strategic Planning](https://arxiv.org/html/2506.04651) | arXiv 2506.04651 | Memory + weights | Long-horizon strategic eval |  |
 
-### <a id="s8"></a>S8 — Distribution  ·  `19 systems`
+### <a id="s8"></a>S8 — Distribution  ·  `20 systems`
 
 > How experience moves across agents, users, teams, and repositories — multi-agent sharing, federated pools, protocols, skill registries.
 
@@ -303,6 +304,7 @@ cross-cutting **Governance / threat** layer that the others omit.
 | 2026 | [EvoTool](https://arxiv.org/abs/2603.04900) | arXiv | Tool registry | Tools-from-experience |  |
 | 2026 | [Privacy-Preserving Multi-Agent Memory with Bayesian Trust Defense](https://arxiv.org/html/2603.02240v1) | arXiv 2603.02240 | Memory | Privacy-preserving multi-agent memory |  |
 | 2026 | [The Single-Multi Evolution Loop](https://arxiv.org/abs/2602.05182) | arXiv | Weights | Single-multi loop |  |
+| 2026 | [Who Remembers What? Multi-Granularity Memory Extraction for Multi-User, Multi-Agent Interaction (MixUA)](https://arxiv.org/abs/2611.10439) | arXiv 2611.10439 | Memory | Assigns each lesson to a user-agent pair, user, agent, or global scope |  |
 | 2025 | [AgentRxiv: Parallel AI Research Labs](https://arxiv.org/abs/2503.18102) | arXiv | Memory + skills | +13.7% via shared research |  |
 | 2025 | [Alita: Autonomous MCP Construction](https://arxiv.org/abs/2505.20286) | arXiv | Tool registry | Autonomous tool creation |  |
 | 2025 | [Hermes Agent: Persistent Skills for Personal AI](https://www.turingpost.com/p/hermes) | Industry blog | Skill files | Persistent personal-agent skills |  |
@@ -580,5 +582,5 @@ date refresh automatically each week.
 ---
 
 <div align="center">
-<sub>Last verified 2026-12-28 · built from <code>data/literature_matrix.csv</code> by <code>scripts/build_readme.py</code></sub>
+<sub>Last verified 2027-01-01 · built from <code>data/literature_matrix.csv</code> by <code>scripts/build_readme.py</code></sub>
 </div>
