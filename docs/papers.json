@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28",
+ "generated": "2027-01-01",
  "stage_names": {
   "1": "Acquisition",
   "2": "Representation",
@@ -402,6 +402,23 @@
    "updated": "Weights",
    "experience": "Trajectories",
    "contribution": "Trajectory-SFT amplifies interface shortcutting",
+   "code": ""
+  },
+  {
+   "bibkey": "wang2026mixua",
+   "title": "Who Remembers What? Multi-Granularity Memory Extraction for Multi-User, Multi-Agent Interaction (MixUA)",
+   "link": "https://arxiv.org/abs/2611.10439",
+   "direct": true,
+   "year": 2026,
+   "venue": "arXiv 2611.10439",
+   "stages": [
+    5,
+    8
+   ],
+   "kind": "system",
+   "updated": "Memory",
+   "experience": "Trajectories",
+   "contribution": "Assigns each lesson to a user-agent pair, user, agent, or global scope",
    "code": ""
   },
   {
